@@ -42,10 +42,10 @@ The goal was to create a precise UI clone using Flutter's widget system, ensurin
     </tr>
     <tr>
       <td align="center">
-        <img src="https://user-images.githubusercontent.com/placeholder_home.png" width="280" alt="Home Screen" style="border-radius: 10px;"/>
+        <img src="https://github.com/user-attachments/assets/5f93e11c-609d-4b8e-be2a-a7d3daa8f2ec" width="280" alt="Home Screen" style="border-radius: 10px;"/>
       </td>
       <td align="center">
-        <img src="https://user-images.githubusercontent.com/placeholder_detail.png" width="280" alt="Details Screen" style="border-radius: 10px;"/>
+        <img src="https://github.com/user-attachments/assets/80659c61-2044-42dc-b464-4b9ef7f43bd3" width="280" alt="Details Screen" style="border-radius: 10px;"/>
       </td>
     </tr>
   </table>
